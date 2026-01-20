@@ -1,0 +1,22 @@
+resources
+| where type == "microsoft.storage/storageaccounts"
+| project
+    subscriptionId,
+    resourceGroup = resourceGroup,
+    name,
+    location,
+    minimumTlsVersion = tostring(properties.minimumTlsVersion)
+| extend tlsFlag =
+    case(
+        isnull(minimumTlsVersion) or minimumTlsVersion == "",
+            "missing (treat as <1.2)",
+        minimumTlsVersion == "TLS1_0",
+            "TLS1_0",
+        minimumTlsVersion == "TLS1_1",
+            "TLS1_1",
+        minimumTlsVersion == "TLS1_2",
+            "TLS1_2",
+        strcat("other: ", minimumTlsVersion)
+    )
+| where tlsFlag != "TLS1_2"
+| order by subscriptionId, resourceGroup, name
