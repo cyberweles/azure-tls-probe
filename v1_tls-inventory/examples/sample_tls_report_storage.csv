@@ -1,0 +1,6 @@
+subscriptionId,resourceGroup,name,location,minimumTlsVersion,tlsFlag
+sub-001,rg-tls-test,storprod01,westeurope,TLS1_0,TLS1_0
+sub-001,rg-tls-test,storlegacy02,westeurope,TLS1_1,TLS1_1
+sub-001,rg-tls-test,stordev03,westeurope,,MISSING
+sub-002,rg-other,storbackup04,northeurope,TLS1_0,TLS1_0
+sub-003,rg-other,storlogs05,westeurope,TLS1_1,TLS1_1

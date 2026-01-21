@@ -1,0 +1,7 @@
+# generated
+v1_tls-inventory/tls_report_storage.csv
+v2_tls-dep-probe/tls_dependencies.csv
+
+# allow sample data
+!v1_tls-inventory/examples/*.csv
+!v2_tls-dep-probe/examples/*.csv

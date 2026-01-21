@@ -1,0 +1,6 @@
+storageAccount,sourceType,sourceName,signal,notes
+storprod01,inventory,-,inventory-only,placeholder; integrate App Insights / Storage logs here; fqdn_candidates=storprod01.blob.core.windows.net;storprod01.queue.core.windows.net;storprod01.table.core.windows.net;storprod01.file.core.windows.net
+storlegacy02,inventory,-,inventory-only,placeholder; integrate App Insights / Storage logs here; fqdn_candidates=storlegacy02.blob.core.windows.net;storlegacy02.queue.core.windows.net;storlegacy02.table.core.windows.net;storlegacy02.file.core.windows.net
+stordev03,inventory,-,inventory-only,placeholder; integrate App Insights / Storage logs here; fqdn_candidates=stordev03.blob.core.windows.net;stordev03.queue.core.windows.net;stordev03.table.core.windows.net;stordev03.file.core.windows.net
+storbackup04,inventory,-,inventory-only,placeholder; integrate App Insights / Storage logs here; fqdn_candidates=storbackup04.blob.core.windows.net;storbackup04.queue.core.windows.net;storbackup04.table.core.windows.net;storbackup04.file.core.windows.net
+storlogs05,inventory,-,inventory-only,placeholder; integrate App Insights / Storage logs here; fqdn_candidates=storlogs05.blob.core.windows.net;storlogs05.queue.core.windows.net;storlogs05.table.core.windows.net;storlogs05.file.core.windows.net
